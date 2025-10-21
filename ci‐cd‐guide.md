@@ -16,7 +16,6 @@
 3. Auto-deploy `dev` to Render
 4. Merge `dev` → `main` triggers production deployment (Google Cloud)
 ---
----
 ## Environment Configuration
 
 Use `.env` for dev:
