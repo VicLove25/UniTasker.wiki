@@ -7,6 +7,7 @@
 | **Spencer Blake** | Product Manager / Backend Dev | Information Technology | Cybersecurity Analyst & Network Engineer | Bridges technology and people through thoughtful design and security awareness. | Type 5 / ISTJ | Strong in planning and follow-through; occasionally overanalyzes details before acting. |
 | **Victor Love** | Developer | CIS (Cyber Security Minor) | Cyber Security Analyst / IT Consultant | Focused on applying information systems knowledge to solve complex security challenges. | Enneagram Type: 3w4 | Good communicator and resilient worker. |
 | **Connor Moore** | Developer | ITE (Cyber Security Minor) | Cyber Intern | Applying technical expertise to address complex security challenges | Enneagram Type: 2w1 / INFP | driven by a desire to help others. |
+| **Preya Patel** | Front-End Developer / UX Designer | Information Technology | UX/UI Design & User Experience Research | Passionate about creating intuitive and visually engaging digital experiences that connect users with technology in meaningful ways. | Type 2w3 / INFJ | Brings empathy and creativity to team projects; balances design thinking with strong attention to detail and collaboration. |
 ---
 
 # Meeting Notes 10/21/2025
