@@ -23,7 +23,6 @@ Use `.env` for dev:
 - Store `.env` secrets securely on Render/Google Cloud.
 - Never push `.env` to the repository.
 ---
----
 ## Issue Management
 
 - All work starts with a GitHub Issue.
@@ -31,7 +30,6 @@ Use `.env` for dev:
   - `dev`, `meeting`, `infra`, `bug`, `epic`
 - Milestones organize deliverables by date/sprint.
 - Issues must be linked in PRs for traceability.
----
 ---
 # Security, Privacy & Ethics
 
