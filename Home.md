@@ -8,7 +8,7 @@
 | **Victor Love** | Developer | CIS (Cyber Security Minor) | Cyber Security Analyst / IT Consultant | Focused on applying information systems knowledge to solve complex security challenges. | Enneagram Type: 3w4 | Good communicator and resilient worker. |
 ---
 
-#Meeting Notes 10/21/2025
+# Meeting Notes 10/21/2025
 - Do a SCRUM Process/Agile development
 - Database - Keep users and templates separate - same cluster separate tables
 - Meeting times - Tuesday once every two weeks progressing into more frequent meeting times once divulging into code
