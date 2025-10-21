@@ -14,6 +14,9 @@
 - Do a SCRUM Process/Agile development
 - Database - Keep users and templates separate - same cluster separate tables
 - Meeting times - Tuesday once every two weeks progressing into more frequent meeting times once divulging into code
+- FrontEnd: Connor Moore & Spencer Blake
+- BackEnd: Preya Patel & Jason Conkle
+- Floater: Victor Love
 # Security & Privacy
 
 ## Authentication
