@@ -43,3 +43,12 @@ Below are screenshots and UI inspirations that guide the design direction for Un
 > Clean input method for quickly adding tasks and subtasks without clutter. Great for mobile responsiveness.
 
 ---
+### 🖼️ Image 6: Streamlined Task Grouping
+<img width="681" height="462" alt="Screenshot 2025-10-21 134213" src="https://github.com/user-attachments/assets/a13dc0ed-7aec-42f2-a3f2-d9dc28e0d838" />
+
+> Visual separation of task groups with clear headers. Enhances readability and supports drag-and-drop interactions.
+
+### 🖼️ Image 7: Compact Action Panel
+<img width="548" height="390" alt="Screenshot 2025-10-21 134233" src="https://github.com/user-attachments/assets/3d601eea-3c70-4c53-a93c-8445222e631e" />
+
+> Minimalist overlay for quick task actions like editing, deleting, or moving. Keeps the UI clean while boosting efficiency.
