@@ -89,7 +89,7 @@ UniTasker transforms mental clutter into actionable steps, reducing student stre
 - [Frontend Deployment URL](#) *(coming soon)*  
 - [Backend Deployment URL](#) *(coming soon)*  
 - [Wiki Home](../wiki)  
-- [GitHub Project Board](../projects)  
+- [GitHub Project Board](../projects/1)  
 
 ---
 
