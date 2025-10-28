@@ -28,7 +28,7 @@ Victor: Task page - taskpage.html add page and create box to hold task once crea
 - BackEnd
 Jason - Building database and test users to work with frontend
 Priya - Helping build the database
-Timelines - Parts working due 11/4/2025
+- Timelines - Parts working due 11/4/2025
 # Security & Privacy
 
 ## Authentication
