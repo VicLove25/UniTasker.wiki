@@ -18,6 +18,17 @@
 - FrontEnd: Connor Moore & Spencer Blake
 - BackEnd: Preya Patel & Jason Conkle
 - Floater: Victor Love
+
+# Meeting Notes 10/28/2025
+- Discuss layout of the page
+- FrontEnd 
+Spencer: Working on Nav bar and the task Boxes for the dashboard 
+Connor: Colors
+Victor: Task page - taskpage.html add page and create box to hold task once created
+- BackEnd
+Jason - Building database and test users to work with frontend
+Priya - Helping build the database
+Timelines - Parts working due 11/4/2025
 # Security & Privacy
 
 ## Authentication
