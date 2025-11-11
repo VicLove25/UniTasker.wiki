@@ -29,6 +29,12 @@ Victor: Task page - taskpage.html add page and create box to hold task once crea
 Jason - Building database and test users to work with frontend
 Priya - Helping build the database
 - Timelines - Parts working due 11/4/2025
+
+# Meeting Notes 11/11/2025
+- Make all the pages look the same (Nav Bar, links tied to each page, etc...)
+- Calendar page
+
+
 # Security & Privacy
 
 ## Authentication
