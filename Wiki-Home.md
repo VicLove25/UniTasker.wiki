@@ -34,6 +34,13 @@ Priya - Helping build the database
 - Make all the pages look the same (Nav Bar, links tied to each page, etc...)
 - Calendar page
 
+# Standup Notes 11/13/2025
+- Use labels for our work
+- Use Projects for Visibility
+- Use the Labels throughout our projects
+- Set up a milestone for ideas
+- 
+
 
 # Security & Privacy
 
