@@ -9,7 +9,7 @@ As a student, I want to create main tasks (like "Graduate") and subtasks (like "
 - Users can create and delete main tasks  
 - Users can add and delete subtasks dynamically  
 - Tasks and subtasks persist across sessions  
-- Responsive UI on desktop and mobile  
+- Responsive UI on desktop 
 - Secure user authentication implemented
 
 ---
