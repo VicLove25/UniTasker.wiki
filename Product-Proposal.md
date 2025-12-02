@@ -1,6 +1,20 @@
 # UniTasker Product Proposal
 
-## 1. Product Overview
+## 1. User Story & Acceptance Criteria
+
+**User Story:**  
+As a student, I want to create main tasks (like "Graduate") and subtasks (like "Buy cap and gown") so that I can stay organized and never miss important deadlines.
+
+**Minimum Acceptance Criteria:**  
+- Users can create and delete main tasks  
+- Users can add and delete subtasks dynamically  
+- Tasks and subtasks persist across sessions  
+- Responsive UI on desktop and mobile  
+- Secure user authentication implemented
+
+---
+
+## 2. Product Overview
 
 **Product Name:** UniTasker  
 **Team Name & Mascot:** UniTasker 🎓
@@ -9,13 +23,13 @@ UniTasker is a task management application designed specifically for college stu
 
 ---
 
-## 2. Problem Statement
+## 3. Problem Statement
 
 College students often juggle multiple responsibilities, deadlines, and projects. Without a clear system to organize and track these tasks, students can feel overwhelmed, leading to missed deadlines and increased stress.
 
 ---
 
-## 3. Target Audience
+## 4. Target Audience
 
 - College students enrolled in various academic programs
 - Students balancing coursework, extracurricular activities, and personal responsibilities
@@ -23,7 +37,7 @@ College students often juggle multiple responsibilities, deadlines, and projects
 
 ---
 
-## 4. Goals & Objectives
+## 5. Goals & Objectives
 
 - Provide an intuitive interface to create, view, and manage tasks and subtasks
 - Enable task persistence across sessions through backend storage
@@ -34,7 +48,7 @@ College students often juggle multiple responsibilities, deadlines, and projects
 
 ---
 
-## 5. Key Features
+## 6. Key Features
 
 | Feature                  | Description                                          | Status          |
 |--------------------------|------------------------------------------------------|-----------------|
@@ -48,19 +62,6 @@ College students often juggle multiple responsibilities, deadlines, and projects
 
 ---
 
-## 6. User Story & Acceptance Criteria
-
-**User Story:**  
-As a student, I want to create main tasks (like "Graduate") and subtasks (like "Buy cap and gown") so that I can stay organized and never miss important deadlines.
-
-**Minimum Acceptance Criteria:**  
-- Users can create and delete main tasks  
-- Users can add and delete subtasks dynamically  
-- Tasks and subtasks persist across sessions  
-- Responsive UI on desktop and mobile  
-- Secure user authentication implemented
-
----
 
 ## 7. Value Proposition & Knowledge Management Impact
 
