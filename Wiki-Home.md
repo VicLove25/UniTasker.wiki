@@ -43,6 +43,7 @@ Priya - Helping build the database
 
 # Major Merge 12/1/2025
 - Merge the Calendar to Dev
+- Merge Dev to Main
 
 # Security & Privacy
 
