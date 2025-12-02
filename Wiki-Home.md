@@ -41,6 +41,8 @@ Priya - Helping build the database
 - Set up a milestone for ideas
 - Set up a render for our dev branch
 
+# Major Merge 12/1/2025
+- Merge the Calendar to Dev
 
 # Security & Privacy
 
